@@ -4,7 +4,7 @@ Os vinte mistérios do Rosário e as orações do terço, em português e latim,
 
 Página: https://jfcouti.github.io/terco/
 
-Ao mudar qualquer arquivo, troque também o número da versão (`rosario-v1`) no começo de `sw.js`, para que os aparelhos com o app instalado recebam a atualização.
+Ao mudar qualquer arquivo, troque também o número da versão (`rosario-v2`) no começo de `sw.js`, para que os aparelhos com o app instalado recebam a atualização.
 
 As fontes Alegreya e Alegreya SC usam a licença SIL Open Font (`LICENCA-FONTES.txt`).
 
